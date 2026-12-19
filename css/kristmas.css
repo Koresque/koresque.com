@@ -78,3 +78,25 @@
 @media(max-width:900px){.k-books{grid-template-columns:repeat(2,1fr)}.k-books .cover{height:260px}}
 @media(max-width:760px){.k-steps,.k-card{grid-template-columns:1fr}.k-card{text-align:center;border-radius:32px 70px}.k-card h2{text-align:center}.k-card img{max-width:280px;margin:0 auto}.k-hero{border-radius:32px 70px;padding:5.2rem 1.1rem 5.4rem;background-size:auto,120px auto,120px auto}[dir=rtl] .k-hero,[dir=rtl] .k-card{border-radius:70px 32px}.k-btn{width:100%;text-align:center}}
 @media(max-width:420px){.k-books{gap:.8rem}.k-books .cover{height:200px}.k-books article{padding:.7rem .6rem 1rem}.k-books h3{font-size:1.3rem}}
+
+/* Homepage offer swap (17-25 December 2026): during the promo the regular US$39.99 Complete set box
+   is hidden and the Kristmas discount box is shown. When js/kristmas.js adds "kristmas-ended"
+   at 2026-12-26T00:00:00+11:00, the Kristmas box (.k-promo) is hidden and the regular box returns. */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+html:not(.kristmas-ended) .k-regular-offer{display:none!important}
+.kristmas-ended .k-home-offer{display:none!important}
+.k-home-offer{border:2px solid var(--gold);background:linear-gradient(135deg,rgba(255,255,255,.92),var(--krist-cream) 55%,var(--gold-soft))}
+.k-home-offer .k-home-label{background:linear-gradient(120deg,var(--gold-deep),var(--gold));color:#fff;letter-spacing:.08em}
+.k-home-eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.82rem;font-weight:600;color:var(--berry);margin:.9rem 0 .2rem}
+.k-home-offer h2{color:var(--krist-ink)}
+.k-home-offer h2 em{font-style:italic;color:var(--gold-deep)}
+.k-home-now{color:var(--berry);white-space:nowrap}
+.k-home-prices{margin:.8rem 0 .6rem}
+.k-home-prices .was{font-size:1.35rem}
+.k-home-prices .now{font-size:2.6rem}
+.k-arrow{font-size:1.5rem;color:var(--gold-deep);line-height:1}
+.k-home-direct{margin-top:.4rem}
+.k-home-direct a{color:var(--gold-deep);text-decoration:underline}
+[dir=rtl] .k-home-offer .k-home-label,[dir=rtl] .k-home-eyebrow{letter-spacing:0}
+[dir=rtl] .k-arrow{display:inline-block;transform:scaleX(-1)}
+@media(max-width:480px){.k-home-prices .now{font-size:2.2rem}.k-home-offer .buttons .k-btn{width:100%;text-align:center}}
