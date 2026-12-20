@@ -31,6 +31,12 @@
 .k-digital{font-size:.92rem;opacity:.9}
 .k-btn{background:linear-gradient(120deg,#0b3a4a,#1f5f73);color:#fff!important;font-size:1.2rem;padding:1rem 2.2rem;border:2px solid var(--gold);box-shadow:0 10px 24px rgba(11,58,74,.25)}
 .k-hero .buttons,.k-center .buttons{justify-content:center}
+/* Free chapter buttons: sit beside the main CTA, wrap and centre cleanly on mobile */
+.k-offer .buttons{display:flex;flex-wrap:wrap;gap:.75rem 1rem;justify-content:center;align-items:center}
+.k-offer .buttons .btn.secondary{font-size:1.1rem;padding:.95rem 1.8rem;border-color:var(--gold);max-width:100%;box-sizing:border-box}
+.k-free-chapter{justify-content:center;margin-top:1.5rem}
+.k-free-chapter .btn.secondary{font-size:1.1rem;border-color:var(--gold);max-width:100%;box-sizing:border-box}
+@media(max-width:480px){.k-offer .buttons .btn{width:100%;text-align:center}.k-free-chapter .btn.secondary{width:100%;text-align:center}}
 .k-ended{display:none}
 .kristmas-ended .k-promo{display:none!important}
 .kristmas-ended .k-ended{display:block}
